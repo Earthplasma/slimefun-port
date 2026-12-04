@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "staffmod",
+  "version": "${version}",
+  "name": "粘液科技移植版",
+  "description": "Slimefun 全套元素法杖单机复刻，PDC 键名与 Slimefun 保持一致。",
+  "authors": ["Earthplasma"],
+  "license": "GPL-3.0-only",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.earthplasma.staff.StaffMod"],
+    "client": ["com.earthplasma.staff.client.StaffModClient"]
+  },
+  "mixins": ["staffmod.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}
